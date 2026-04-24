@@ -1,0 +1,30 @@
+# Python virtual environment
+.venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# GenshinImpact assets (not needed in repo)
+GenshinImpact/
+
+# Windows artifacts
+nul
+
+# Uploads (runtime data)
+uploads/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# AI config
+.impeccable.md

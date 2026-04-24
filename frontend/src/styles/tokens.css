@@ -1,0 +1,95 @@
+:root {
+  color-scheme: dark;
+
+  /* Typography */
+  --font-display: "Source Han Serif SC", "Noto Serif SC", "Songti SC", serif;
+  --font-body: "Microsoft YaHei", "PingFang SC", "Noto Sans SC", sans-serif;
+  --font-number: "Bahnschrift", "Segoe UI", sans-serif;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-md: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.375rem;
+  --text-2xl: 1.75rem;
+  --text-3xl: 2.25rem;
+  --text-4xl: clamp(2.6rem, 4vw, 3.6rem);
+
+  /* Spacing */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4.5rem;
+  --space-9: 6rem;
+
+  /* Radius */
+  --radius-sm: 0.75rem;
+  --radius-md: 1rem;
+  --radius-lg: 1.5rem;
+  --radius-xl: 2rem;
+  --radius-pill: 999px;
+
+  /* Core palette */
+  --bg-canvas: oklch(0.17 0.02 32);
+  --bg-canvas-strong: oklch(0.13 0.02 28);
+  --bg-panel: oklch(0.23 0.03 35);
+  --bg-panel-strong: oklch(0.27 0.04 36);
+  --bg-elevated: oklch(0.3 0.03 40);
+  --bg-soft: oklch(0.9 0.02 80);
+  --bg-veil: oklch(0.15 0.02 30 / 0.78);
+
+  --brand-wine: oklch(0.47 0.14 18);
+  --brand-wine-strong: oklch(0.39 0.13 18);
+  --brand-gold: oklch(0.76 0.11 82);
+  --brand-copper: oklch(0.58 0.08 52);
+  --brand-ink: oklch(0.37 0.03 35);
+  --brand-cream: oklch(0.92 0.02 83);
+
+  --table-felt: oklch(0.34 0.06 158);
+  --table-felt-dark: oklch(0.27 0.05 158);
+  --table-rail: oklch(0.28 0.03 38);
+  --table-rail-strong: oklch(0.21 0.03 34);
+  --chip-highlight: oklch(0.74 0.12 82);
+
+  /* Text */
+  --text-primary: oklch(0.94 0.01 82);
+  --text-secondary: oklch(0.78 0.02 74);
+  --text-muted: oklch(0.65 0.02 68);
+  --text-soft: oklch(0.58 0.02 63);
+  --text-inverse: oklch(0.18 0.02 36);
+
+  /* Borders */
+  --border-subtle: color-mix(in oklab, var(--brand-gold) 10%, transparent);
+  --border-default: color-mix(in oklab, var(--brand-gold) 20%, transparent);
+  --border-strong: color-mix(in oklab, var(--brand-gold) 34%, transparent);
+
+  /* Semantic */
+  --success: oklch(0.68 0.11 150);
+  --warning: oklch(0.72 0.13 76);
+  --danger: oklch(0.58 0.17 26);
+  --info: oklch(0.63 0.06 225);
+
+  --success-surface: color-mix(in oklab, var(--success) 16%, transparent);
+  --warning-surface: color-mix(in oklab, var(--warning) 18%, transparent);
+  --danger-surface: color-mix(in oklab, var(--danger) 16%, transparent);
+
+  /* Shadows */
+  --shadow-soft: 0 14px 40px oklch(0 0 0 / 0.2);
+  --shadow-panel: 0 24px 64px oklch(0 0 0 / 0.28);
+  --shadow-button: 0 10px 24px oklch(0 0 0 / 0.18);
+  --shadow-table: 0 36px 80px oklch(0 0 0 / 0.34);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 140ms;
+  --duration-normal: 220ms;
+  --duration-slow: 320ms;
+
+  /* Layout */
+  --content-max: 1320px;
+  --focus-ring: 0 0 0 3px color-mix(in oklab, var(--brand-gold) 26%, transparent);
+}
